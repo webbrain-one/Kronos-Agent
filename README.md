@@ -1,3 +1,5 @@
+
+
 # Kronos Agent
 
 **全栈 AI Agent 开源工作台**：流式对话、Workflow 编排、RAG 评测与多模型网关，把 Context Engineering 与工具调用做成可观测、可调试的 playground。
@@ -136,7 +138,7 @@ pnpm install
 pnpm dev
 ```
 
-复制 `.env.example` 为 `apps/.env`，填写 JWT 与豆包模型参数。默认后端为 **Node**；Python：`pnpm dev:server:py`（`KRONOS_SERVER_RUNTIME=py`）。
+复制 `.env.example` 为 `apps/.env`，填写 JWT 与豆包模型参数。默认后端为 **Node**；使用 Python 后端需先执行 `pnpm install:server-py` 创建虚拟环境，随后使用 `pnpm dev:server:py`（`KRONOS_SERVER_RUNTIME=py`）。
 
 ## MVP 对应能力
 
